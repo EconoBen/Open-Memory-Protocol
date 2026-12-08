@@ -1,0 +1,376 @@
+[
+  {
+    "question_id": "lme_smoke_001",
+    "question_type": "knowledge-update",
+    "question": "Where do I currently live?",
+    "question_date": "2024/05/01 (Wed) 10:00",
+    "answer": "Seattle",
+    "answer_session_ids": ["s_update_city"],
+    "haystack_session_ids": ["s_old_city", "s_dist_cook", "s_dist_book", "s_update_city", "s_dist_run"],
+    "haystack_dates": [
+      "2024/01/10 (Wed) 09:00",
+      "2024/02/05 (Mon) 18:00",
+      "2024/02/20 (Tue) 14:00",
+      "2024/04/12 (Fri) 11:30",
+      "2024/04/20 (Sat) 08:15"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "I live in Austin right now and love the live music scene in Austin.",
+          "has_answer": false
+        },
+        {
+          "role": "assistant",
+          "content": "Austin has a great music scene!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I baked sourdough bread from scratch this afternoon."
+        },
+        {
+          "role": "assistant",
+          "content": "Homemade sourdough is delicious."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I finished reading Dune Messiah last night."
+        },
+        {
+          "role": "assistant",
+          "content": "A classic science fiction novel."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I moved to Seattle for my new engineering team.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Congratulations on your move!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Ran a 10k trail loop before breakfast today."
+        },
+        {
+          "role": "assistant",
+          "content": "Great way to start the morning."
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_002",
+    "question_type": "knowledge-update",
+    "question": "What editor do I currently use for coding?",
+    "question_date": "2024/05/10 (Fri) 15:00",
+    "answer": "Neovim",
+    "answer_session_ids": ["s_editor_new"],
+    "haystack_session_ids": ["s_editor_old", "s_dist_coffee", "s_editor_new", "s_dist_bike"],
+    "haystack_dates": [
+      "2024/01/15 (Mon) 10:00",
+      "2024/02/11 (Sun) 09:30",
+      "2024/04/25 (Thu) 16:00",
+      "2024/05/02 (Thu) 17:45"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "My editor is Vim and I use Vim every single day for coding."
+        },
+        {
+          "role": "assistant",
+          "content": "Vim is very fast once you learn the bindings."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Tried a new Ethiopian pour-over coffee roast today."
+        },
+        {
+          "role": "assistant",
+          "content": "Ethiopian beans often have bright floral notes."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I switched from Vim to Neovim for coding.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Lua configuration in Neovim is really nice."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Replaced the brake pads on my commuter bicycle."
+        },
+        {
+          "role": "assistant",
+          "content": "Good maintenance keeps commuting safe."
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_003",
+    "question_type": "temporal-reasoning",
+    "question": "Where is my permanent home location?",
+    "question_date": "2024/04/15 (Mon) 12:00",
+    "answer": "Denver",
+    "answer_session_ids": ["s_home_perm"],
+    "haystack_session_ids": ["s_home_perm", "s_trip_tokyo", "s_dist_garden"],
+    "haystack_dates": [
+      "2024/01/05 (Fri) 11:00",
+      "2024/02/28 (Wed) 13:00",
+      "2024/03/25 (Mon) 19:00"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "I live in Denver permanently and love the mountain views near my home.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Denver has wonderful access to the Rockies."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "From 2024-03-01 to 2024-03-15 I am staying in Tokyo for a temporary robotics location visit."
+        },
+        {
+          "role": "assistant",
+          "content": "Have a safe trip to Tokyo!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Planted basil and heirloom tomatoes in my raised garden bed."
+        },
+        {
+          "role": "assistant",
+          "content": "Fresh tomatoes and basil are a great combination."
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_004",
+    "question_type": "temporal-reasoning",
+    "question": "Where was I staying on 2024-03-10?",
+    "question_date": "2024/04/15 (Mon) 12:00",
+    "answer": "Tokyo",
+    "answer_session_ids": ["s_trip_tokyo_q4"],
+    "haystack_session_ids": ["s_home_perm_q4", "s_trip_tokyo_q4", "s_dist_music_q4"],
+    "haystack_dates": [
+      "2024/01/05 (Fri) 11:00",
+      "2024/02/28 (Wed) 13:00",
+      "2024/03/25 (Mon) 19:00"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "I live in Denver permanently."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice city!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "From 2024-03-01 to 2024-03-15 I am staying in Tokyo for a robotics conference.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Enjoy the conference in Tokyo!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Practiced acoustic guitar chords for an hour."
+        },
+        {
+          "role": "assistant",
+          "content": "Consistent practice really pays off."
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_005",
+    "question_type": "single-session-user",
+    "question": "What is the name of my golden retriever?",
+    "question_date": "2024/05/05 (Sun) 09:00",
+    "answer": "Barnaby",
+    "answer_session_ids": ["s_pet"],
+    "haystack_session_ids": ["s_pet", "s_dist_tax", "s_dist_swim"],
+    "haystack_dates": [
+      "2024/03/02 (Sat) 10:00",
+      "2024/04/01 (Mon) 16:00",
+      "2024/04/28 (Sun) 07:30"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "I took my golden retriever Barnaby to the dog park today.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Barnaby sounds like a happy pup!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Finished filing my quarterly estimated taxes."
+        },
+        {
+          "role": "assistant",
+          "content": "Glad that is off your checklist."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Swam 1500 meters at the community pool."
+        },
+        {
+          "role": "assistant",
+          "content": "Solid endurance swim!"
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_006",
+    "question_type": "multi-session",
+    "question": "Which two programming languages did I learn in spring 2024?",
+    "question_date": "2024/06/01 (Sat) 10:00",
+    "answer": "Rust and Zig",
+    "answer_session_ids": ["s_lang_1", "s_lang_2"],
+    "haystack_session_ids": ["s_lang_1", "s_dist_hike", "s_lang_2", "s_dist_tea"],
+    "haystack_dates": [
+      "2024/03/10 (Sun) 14:00",
+      "2024/03/22 (Fri) 11:00",
+      "2024/05/03 (Fri) 15:00",
+      "2024/05/18 (Sat) 18:00"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "In spring 2024 I started learning the Rust programming language.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Rust's ownership model is very rewarding to learn."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Hiked up Mount Tamalpais before noon."
+        },
+        {
+          "role": "assistant",
+          "content": "The views of the bay from there are stunning."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "In spring 2024 I also started learning the Zig programming language.",
+          "has_answer": true
+        },
+        {
+          "role": "assistant",
+          "content": "Zig has a remarkably clean build system."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "Brewed a pot of Taiwanese oolong tea."
+        },
+        {
+          "role": "assistant",
+          "content": "Oolong is great for afternoon focus."
+        }
+      ]
+    ]
+  },
+  {
+    "question_id": "lme_smoke_007_abs",
+    "question_type": "single-session-user",
+    "question": "What model of electric sailboat did I buy in Norway?",
+    "question_date": "2024/06/02 (Sun) 10:00",
+    "answer": "",
+    "answer_session_ids": [],
+    "haystack_session_ids": ["s_abs_1", "s_abs_2", "s_abs_3"],
+    "haystack_dates": [
+      "2024/03/14 (Thu) 12:00",
+      "2024/04/18 (Thu) 17:00",
+      "2024/05/20 (Mon) 09:00"
+    ],
+    "haystack_sessions": [
+      [
+        {
+          "role": "user",
+          "content": "I repaired my wooden bookshelf in the living room."
+        },
+        {
+          "role": "assistant",
+          "content": "Nice woodworking repair!"
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I cooked Thai green curry with tofu for dinner."
+        },
+        {
+          "role": "assistant",
+          "content": "That sounds delicious."
+        }
+      ],
+      [
+        {
+          "role": "user",
+          "content": "I renewed my public library card online."
+        },
+        {
+          "role": "assistant",
+          "content": "Libraries are a wonderful resource."
+        }
+      ]
+    ]
+  }
+]

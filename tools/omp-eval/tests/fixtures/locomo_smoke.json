@@ -1,0 +1,145 @@
+[
+  {
+    "sample_id": "smoke-conv-1",
+    "conversation": {
+      "speaker_a": "Caroline",
+      "speaker_b": "Melanie",
+      "session_1_date_time": "1:56 pm on 8 May, 2023",
+      "session_1": [
+        {
+          "speaker": "Caroline",
+          "dia_id": "D1:1",
+          "text": "I live in Austin right now and my favorite editor is Vim."
+        },
+        {
+          "speaker": "Melanie",
+          "dia_id": "D1:2",
+          "text": "Nice! I adopted 3 rescue dogs in 2022 and love hiking on weekends."
+        }
+      ],
+      "session_2_date_time": "2:15 pm on 1 June, 2023",
+      "session_2": [
+        {
+          "speaker": "Caroline",
+          "dia_id": "D2:1",
+          "text": "From 2023-06-01 to 2023-06-15 I am staying in Kyoto for a pottery workshop."
+        },
+        {
+          "speaker": "Melanie",
+          "dia_id": "D2:2",
+          "text": "That sounds wonderful, enjoy Kyoto! I am visiting Paris next month for a photography show."
+        }
+      ],
+      "session_3_date_time": "4:30 pm on 20 July, 2023",
+      "session_3": [
+        {
+          "speaker": "Caroline",
+          "dia_id": "D3:1",
+          "text": "Big news: I moved to Seattle! I also switched from Vim to Neovim for daily coding."
+        },
+        {
+          "speaker": "Melanie",
+          "dia_id": "D3:2",
+          "text": "Congrats on Seattle! My photography show in Paris was a huge success."
+        }
+      ]
+    },
+    "qa": [
+      {
+        "question": "Which two cities did Caroline and Melanie travel to for workshops or shows?",
+        "answer": "Kyoto, Paris",
+        "evidence": ["D2:1", "D2:2"],
+        "category": 1
+      },
+      {
+        "question": "Where was Caroline staying on 2023-06-10?",
+        "answer": "Kyoto",
+        "evidence": ["D2:1"],
+        "category": 2
+      },
+      {
+        "question": "Where does Caroline currently live?",
+        "answer": "Seattle; she relocated there in July 2023",
+        "evidence": ["D3:1"],
+        "category": 3
+      },
+      {
+        "question": "How many rescue dogs did Melanie adopt?",
+        "answer": 3,
+        "evidence": ["D1:2"],
+        "category": 4
+      },
+      {
+        "question": "What instrument does Caroline play in the symphony orchestra?",
+        "adversarial_answer": "violin",
+        "evidence": ["D1:1"],
+        "category": 5
+      }
+    ]
+  },
+  {
+    "sample_id": "smoke-conv-2",
+    "conversation": {
+      "speaker_a": "Jordan",
+      "speaker_b": "Priya",
+      "session_1_date_time": "10:00 am on 12 March, 2024",
+      "session_1": [
+        {
+          "speaker": "Jordan",
+          "dia_id": "D1:1",
+          "text": "Our project is called Atlas and I work as a backend engineer."
+        },
+        {
+          "speaker": "Priya",
+          "dia_id": "D1:2",
+          "text": "I joined in 2021 and my favorite database is PostgreSQL."
+        }
+      ],
+      "session_2_date_time": "11:30 am on 10 April, 2024",
+      "session_2": [
+        {
+          "speaker": "Jordan",
+          "dia_id": "D2:1",
+          "text": "We renamed our project to Meridian and rescheduled our standup to Thursday mornings."
+        },
+        {
+          "speaker": "Priya",
+          "dia_id": "D2:2",
+          "text": "Sounds great, I also started using Rust for the ingestion worker."
+        }
+      ]
+    },
+    "qa": [
+      {
+        "question": "What technologies does Priya favor or use for the worker?",
+        "answer": "PostgreSQL, Rust",
+        "evidence": ["D1:2", "D2:2"],
+        "category": 1
+      },
+      {
+        "question": "What year did Priya join the team?",
+        "answer": 2021,
+        "evidence": ["D1:2"],
+        "category": 2
+      },
+      {
+        "question": "What is the current name of Jordan's project?",
+        "answer": "Meridian; renamed from Atlas in April",
+        "evidence": ["D2:1"],
+        "category": 3
+      },
+      {
+        "question": "What is Jordan's role on the team?",
+        "answer": "backend engineer",
+        "evidence": ["D1:1"],
+        "category": 4
+      },
+      {
+        "question": "Which ski resort did Jordan visit in Antarctica?",
+        "adversarial_answer": "Vinson Peak Resort",
+        "evidence": ["D2:1"],
+        "category": 5
+      }
+    ]
+  }
+]

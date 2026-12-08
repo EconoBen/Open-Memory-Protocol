@@ -1,0 +1,46 @@
+[project]
+name = "omp-eval"
+version = "0.1.0"
+description = "Evaluation, benchmark, and conformance suite for the Open Memory Protocol (OMP v0.6.1 / RUNTIME v0.1)"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Open Memory Protocol Initiative", email = "ompi@aidisclosures.org" },
+]
+keywords = ["ai", "agent-memory", "benchmarks", "evaluation", "interoperability", "open-standards"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+
+[project.scripts]
+omp-eval = "omp_eval.cli:main"
+
+[project.urls]
+Homepage = "https://openmemoryprotocol.org"
+Repository = "https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["omp_eval"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
